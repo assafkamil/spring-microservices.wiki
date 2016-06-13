@@ -1,2 +1,2 @@
 * [[Gradle]]
-...* [[Gradle subpage]]
+  * [[Gradle subpage]]
