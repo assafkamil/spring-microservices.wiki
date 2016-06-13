@@ -1,0 +1,1 @@
+Gradle structure for Spring Cloud
