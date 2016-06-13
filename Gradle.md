@@ -1,6 +1,7 @@
 Gradle structure for Spring Cloud
 
-`group 'com.sparkcity'
+`
+group 'com.sparkcity'
 version '1.0.0'
 
 
@@ -48,4 +49,5 @@ dependencies {
     compile("org.springframework.boot:spring-boot-starter-web")
     compile("org.springframework.cloud:spring-cloud-starter-feign")
     compile("org.springframework.cloud:spring-cloud-starter-ribbon")
-}`
+}
+`
