@@ -1,7 +1,7 @@
 Gradle structure for Spring Cloud
 
 `
-group 'com.sparkcity'
+group 'com.sample'
 version '1.0.0'
 
 
