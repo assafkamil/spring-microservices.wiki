@@ -1,6 +1,6 @@
 Gradle structure for Spring Cloud
 
-`
+```gradle
 group 'com.sample'
 version '1.0.0'
 
@@ -50,4 +50,4 @@ dependencies {
     compile("org.springframework.cloud:spring-cloud-starter-feign")
     compile("org.springframework.cloud:spring-cloud-starter-ribbon")
 }
-`
+```
