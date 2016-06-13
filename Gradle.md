@@ -1,1 +1,51 @@
 Gradle structure for Spring Cloud
+
+`group 'com.sparkcity'
+version '1.0.0'
+
+
+buildscript {
+    ext {
+        springBootVersion = '1.3.5.RELEASE'
+        springCloudVersion = 'Brixton.RELEASE'
+        springGradleDepManagement = '0.5.3.RELEASE'
+    }
+    repositories {
+        mavenCentral()
+        maven {
+            url "https://plugins.gradle.org/m2/"
+        }
+    }
+    dependencies {
+        classpath("org.springframework.boot:spring-boot-gradle-plugin:${springBootVersion}")
+        classpath("io.spring.gradle:dependency-management-plugin:${springGradleDepManagement}")
+    }
+}
+
+apply plugin: 'java'
+apply plugin: 'maven'
+
+apply plugin: 'spring-boot'
+apply plugin: "io.spring.dependency-management"
+
+bootRun {
+    systemProperties = System.properties
+}
+
+repositories {
+    mavenCentral()
+    maven { url "http://repo.spring.io/snapshot" }
+    maven { url "http://repo.spring.io/milestone" }
+}
+
+dependencyManagement {
+    imports {
+        mavenBom "org.springframework.cloud:spring-cloud-starter-parent:${springCloudVersion}"
+    }
+}
+
+dependencies {
+    compile("org.springframework.boot:spring-boot-starter-web")
+    compile("org.springframework.cloud:spring-cloud-starter-feign")
+    compile("org.springframework.cloud:spring-cloud-starter-ribbon")
+}`
