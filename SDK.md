@@ -1,0 +1,1 @@
+Microservice SDK is a utility Jar to be used by the microservice's clients
