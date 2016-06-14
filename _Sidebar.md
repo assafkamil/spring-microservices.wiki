@@ -6,4 +6,5 @@
   * [[Feign Client]]
   * [[Microservice Controller]]
   * [[Client Microservices]]
+  * [[Using the SDK]]
   * [[Microservices on localhost]]
