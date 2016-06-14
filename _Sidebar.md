@@ -6,3 +6,4 @@
   * [[Feign Client]]
   * [[Microservice Controller]]
   * [[Client Microservices]]
+  * [[Microservices on localhost]]
