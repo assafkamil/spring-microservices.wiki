@@ -1,6 +1,8 @@
 Create SDK submodule with the name _[microservice-name]_-sdk.
 For example, for microservice named **users** create the **users-sdk**.
 
+Within the SDK project create a package on the name **_com.sample.[microservice-name]_.sdk**
+
 Use the same Gradle template used for microservices.
 
 Add the sdk project as a local dependency for the microservice.
