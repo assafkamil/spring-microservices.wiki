@@ -50,5 +50,9 @@ dependencies {
     compile("org.springframework.boot:spring-boot-starter-web")
     compile("org.springframework.cloud:spring-cloud-starter-feign")
     compile("org.springframework.cloud:spring-cloud-starter-ribbon")
+    compile("org.springframework.boot:spring-boot-starter-data-jpa")
+    compile("mysql:mysql-connector-java")
+    testCompile("com.h2database:h2")
+    testCompile("org.flywaydb.flyway-test-extensions:flyway-dbunit-test:4.0")
 }
 ```
