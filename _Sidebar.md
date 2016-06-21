@@ -2,6 +2,7 @@
   * [[Spring Cloud Microservice Template]]
 * DB
   * [[DB Configuration]]
+  * [[Flyway configuration]]
 * [[SDK]]
   * [[SDK Submodule]]
   * [[Feign Controller Interface]]
@@ -10,4 +11,3 @@
   * [[Client Microservices]]
   * [[Using the SDK]]
   * [[Microservices on localhost]]
-  * [[Flyway configuration]]
