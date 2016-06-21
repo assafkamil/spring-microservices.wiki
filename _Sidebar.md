@@ -10,3 +10,4 @@
   * [[Client Microservices]]
   * [[Using the SDK]]
   * [[Microservices on localhost]]
+  * [[Flyway configuration]]
