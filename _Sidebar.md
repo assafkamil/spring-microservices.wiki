@@ -1,5 +1,7 @@
 * Gradle
   * [[Spring Cloud Microservice Template]]
+* DB
+  * [[DB Configuration]]
 * [[SDK]]
   * [[SDK Submodule]]
   * [[Feign Controller Interface]]
